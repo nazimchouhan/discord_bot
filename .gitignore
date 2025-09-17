@@ -1,2 +1,4 @@
 # Ignore node_modules (dependencies installed via npm/yarn)
 node_modules/
+# .gitignore
+.env
