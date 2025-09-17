@@ -1,4 +1,6 @@
 const {Client,GatewayIntentBits } =require("discord.js");
+require("dotenv").config();
+
 
 const client = new Client({intents: [GatewayIntentBits.Guilds,GatewayIntentBits.GuildMessages,GatewayIntentBits.MessageContent]});
 
@@ -22,4 +24,4 @@ client.on("interactionCreate",(interaction)=>{
     interaction.reply("Pong");
 })
 
-client.login("MTQxNzkwOTI3NDExMzIxNjU1Mw.GJ6G0J.c84hh9126O5T5btHj6yDW6nCS9vefc-D8CJUWc");
+client.login(process.env.DISCORD_TOKEN);
